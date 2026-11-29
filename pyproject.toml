@@ -1,0 +1,23 @@
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "video-to-text-okdata"
+version = "0.1.0"
+description = "抖音、小红书、快手、B站等视频链接转文字，输出 txt、SRT、VTT、Markdown 或 JSON（okdata 社媒数据 API）。"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+video-to-text = "video_to_text:main"
+
+[project.urls]
+Homepage = "https://github.com/okdataapi/video-to-text"
+API = "https://okdata.online/zh/apis/douyin/videos/transcript/get/"
+
+[tool.hatch.build.targets.wheel]
+only-include = ["video_to_text.py"]
