@@ -7,6 +7,7 @@
 - 一次可以给多个链接，或者一个链接文件；
 - 一个 Python 文件，只用标准库，Python 3.9+；
 - 按视频计费，抖音每个 $0.044。
+- 不想装命令行：直接在 [okdata 控制台的视频转文字](https://okdata.online/zh/console/transcribe/?src=gh-video-to-text) 里贴链接，网页上出文字稿。
 
 ## 效果
 
