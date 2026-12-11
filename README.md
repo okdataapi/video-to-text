@@ -101,18 +101,18 @@ video-to-text -f 竞品.txt -o 文字稿/   # 再把整个文件夹交给 Claude
 
 | 平台 | 支持的链接 | 文字来源 | 每个视频 |
 |---|---|---|---|
-| 抖音 | `v.douyin.com` 分享链接、`douyin.com/video/…` | 语音识别 | [$0.044](https://okdata.online/zh/apis/douyin/videos/transcript/get/?src=gh-video-to-text) |
-| 小红书 | `xhslink.com` 分享链接、`xiaohongshu.com/explore/…`（视频笔记） | 语音识别 | [$0.084](https://okdata.online/zh/apis/xiaohongshu/videos/transcript/get/?src=gh-video-to-text) |
-| 快手 | `v.kuaishou.com`、`kuaishou.com/short-video/…` | 语音识别 | [$0.044](https://okdata.online/zh/apis/kuaishou/videos/transcript/get/?src=gh-video-to-text) |
-| B站 | `bilibili.com/video/BV…`、纯 BV 号 | 视频字幕（UP 主上传的或 AI 字幕） | [$0.003](https://okdata.online/zh/apis/bilibili/videos/transcript/get/?src=gh-video-to-text) |
-| 微博 | `weibo.com` 带视频的微博 | 语音识别 | [$0.044](https://okdata.online/zh/apis/weibo/videos/transcript/get/?src=gh-video-to-text) |
-| 今日头条 | `toutiao.com/video/…` | 语音识别 | [$0.044](https://okdata.online/zh/apis/toutiao/videos/transcript/get/?src=gh-video-to-text) |
-| 西瓜视频 | `ixigua.com/…` | 语音识别 | [$0.044](https://okdata.online/zh/apis/xigua/videos/transcript/get/?src=gh-video-to-text) |
-| TikTok | `tiktok.com/@…/video/…`、`vm.tiktok.com` | 视频字幕 | [$0.002](https://okdata.online/zh/apis/tiktok/videos/transcript/get/?src=gh-video-to-text) |
-| YouTube | `watch?v=`、`youtu.be`、Shorts | 视频字幕 | [$0.004](https://okdata.online/zh/apis/youtube/videos/transcript/get/?src=gh-video-to-text) |
-| Instagram | `instagram.com/reel/…`、`/p/…`（2 分钟以内） | 视频字幕 | [$0.004](https://okdata.online/zh/apis/instagram/posts/transcript/get/?src=gh-video-to-text) |
-| X | `x.com/…/status/…` 带视频的帖子 | 语音识别 | [$0.042](https://okdata.online/zh/apis/x/posts/transcript/get/?src=gh-video-to-text) |
-| Reddit | `reddit.com/r/…/comments/…` 站内视频 | 视频字幕 | [$0.004](https://okdata.online/zh/apis/reddit/posts/transcript/get/?src=gh-video-to-text) |
+| 抖音 | `v.douyin.com` 分享链接、`douyin.com/video/…` | 语音识别 | [$0.06](https://okdata.online/zh/apis/douyin/videos/transcript/get/?src=gh-video-to-text) |
+| 小红书 | `xhslink.com` 分享链接、`xiaohongshu.com/explore/…`（视频笔记） | 语音识别 | [$0.095](https://okdata.online/zh/apis/xiaohongshu/videos/transcript/get/?src=gh-video-to-text) |
+| 快手 | `v.kuaishou.com`、`kuaishou.com/short-video/…` | 语音识别 | [$0.06](https://okdata.online/zh/apis/kuaishou/videos/transcript/get/?src=gh-video-to-text) |
+| B站 | `bilibili.com/video/BV…`、纯 BV 号 | 视频字幕（UP 主上传的或 AI 字幕） | [$0.005](https://okdata.online/zh/apis/bilibili/videos/transcript/get/?src=gh-video-to-text) |
+| 微博 | `weibo.com` 带视频的微博 | 语音识别 | [$0.06](https://okdata.online/zh/apis/weibo/videos/transcript/get/?src=gh-video-to-text) |
+| 今日头条 | `toutiao.com/video/…` | 语音识别 | [$0.06](https://okdata.online/zh/apis/toutiao/videos/transcript/get/?src=gh-video-to-text) |
+| 西瓜视频 | `ixigua.com/…` | 语音识别 | [$0.06](https://okdata.online/zh/apis/xigua/videos/transcript/get/?src=gh-video-to-text) |
+| TikTok | `tiktok.com/@…/video/…`、`vm.tiktok.com` | 视频字幕 | [$0.0025](https://okdata.online/zh/apis/tiktok/videos/transcript/get/?src=gh-video-to-text) |
+| YouTube | `watch?v=`、`youtu.be`、Shorts | 视频字幕 | [$0.005](https://okdata.online/zh/apis/youtube/videos/transcript/get/?src=gh-video-to-text) |
+| Instagram | `instagram.com/reel/…`、`/p/…`（2 分钟以内） | 视频字幕 | [$0.005](https://okdata.online/zh/apis/instagram/posts/transcript/get/?src=gh-video-to-text) |
+| X | `x.com/…/status/…` 带视频的帖子 | 语音识别 | [$0.06](https://okdata.online/zh/apis/x/posts/transcript/get/?src=gh-video-to-text) |
+| Reddit | `reddit.com/r/…/comments/…` 站内视频 | 视频字幕 | [$0.005](https://okdata.online/zh/apis/reddit/posts/transcript/get/?src=gh-video-to-text) |
 
 所有平台都返回带时间的分段，五种格式都能出。
 
