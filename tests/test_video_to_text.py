@@ -159,7 +159,7 @@ class CliTest(unittest.TestCase):
         self.assertEqual(self.run_cli(SHARE, "--budget", "0.01")[0], 3)
         code, _, log = self.run_cli(SHARE, "https://www.xiaohongshu.com/explore/64c8df3b000000001700cdbc", "--dry-run", key="")
         self.assertEqual(code, 0)
-        self.assertIn("最多 $0.128", log)
+        self.assertIn("最多 $0.155", log)
         code, _, log = self.run_cli(SHARE, key="")
         self.assertEqual(code, 2)
         self.assertIn("src=gh-video-to-text", log)

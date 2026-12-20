@@ -6,14 +6,14 @@
 - 直接贴 App 里复制出来的整段分享文案，链接会自己找出来，平台也自动认；
 - 一次可以给多个链接，或者一个链接文件；
 - 一个 Python 文件，只用标准库，Python 3.9+；
-- 按视频计费，抖音每个 $0.044。
+- 按视频计费，抖音每个 $0.06。
 - 不想装命令行：直接在 [okdata 控制台的视频转文字](https://okdata.online/zh/console/transcribe/?src=gh-video-to-text) 里贴链接，网页上出文字稿。
 
 ## 效果
 
 ```bash
 $ video-to-text https://www.xiaohongshu.com/explore/64c8df3b000000001700cdbc --format srt
-1 个视频，最多 $0.084
+1 个视频，最多 $0.095
 1
 00:00:00,000 --> 00:00:11,270
 新入的便携式咖啡机也太好玩了，还送了一个便携包，差不多两个巴掌大小吧，放在我的办公桌上刚刚好，也不太占空间。
@@ -26,7 +26,7 @@ $ video-to-text https://www.xiaohongshu.com/explore/64c8df3b000000001700cdbc --f
 00:00:19,821 --> 00:00:30,349
 不到5秒它就出液了，这油脂看起来还挺不错，用萃取的咖啡来做个荔枝冰拿铁吧，看看这效果是不是很不错。
 ...
-完成 1/1，花费 $0.084
+完成 1/1，花费 $0.095
 ```
 
 一条抖音视频转成 Markdown（节选）：
@@ -122,7 +122,7 @@ video-to-text -f 竞品.txt -o 文字稿/   # 再把整个文件夹交给 Claude
 - 微信视频号目前没有转文字的接口，给视频号链接会直接报错，不会调用。
 - B站 `b23.tv` 短链请先在浏览器打开，复制带 BV 号的地址。
 
-算个账：拆 100 条抖音视频是 $4.40，100 条小红书 $8.40，100 条 B站 $0.30。按次付费，不用订阅。价格以
+算个账：拆 100 条抖音视频是 $6，100 条小红书 $9.50，100 条 B站 $0.50。按次付费，不用订阅。价格以
 [prices.json](https://github.com/okdataapi/okdata/blob/main/docs/prices.json) 为准。
 
 ## 说明
@@ -142,7 +142,7 @@ video-to-text -f 竞品.txt -o 文字稿/   # 再把整个文件夹交给 Claude
 YouTube, Instagram, X or Reddit video into text, SRT, VTT, Markdown with timestamps, or JSON. Paste a link or a whole
 share text copied from the app; the platform is detected from the link. Several links or a file of links work too.
 Data comes from the [okdata](https://okdata.online/?src=gh-video-to-text) social data API, paid per call: Douyin
-$0.044 per video, RedNote $0.084, Bilibili $0.003, TikTok $0.002 (full table above). A new key comes with trial
+$0.06 per video, RedNote $0.095, Bilibili $0.005, TikTok $0.0025 (full table above). A new key comes with trial
 credit. One Python file, standard library only, Python 3.9+, MIT.
 
 ```bash
