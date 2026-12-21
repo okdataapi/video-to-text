@@ -45,18 +45,18 @@ class Platform(NamedTuple):
 
 
 PLATFORMS: Dict[str, Platform] = {p.name: p for p in [
-    Platform("douyin", "抖音", "douyin.videos.transcript.get", Decimal("0.06"), ("douyin.com", "iesdouyin.com"), True, False),
-    Platform("xiaohongshu", "小红书", "xiaohongshu.videos.transcript.get", Decimal("0.095"), ("xiaohongshu.com", "xhslink.com"), True, False),
-    Platform("kuaishou", "快手", "kuaishou.videos.transcript.get", Decimal("0.06"), ("kuaishou.com", "gifshow.com", "chenzhongtech.com"), True, False),
-    Platform("bilibili", "B站", "bilibili.videos.transcript.get", Decimal("0.005"), ("bilibili.com",), False, True),
+    Platform("douyin", "抖音", "douyin.get.video_transcript", Decimal("0.06"), ("douyin.com", "iesdouyin.com"), True, False),
+    Platform("xiaohongshu", "小红书", "xiaohongshu.get.video_transcript", Decimal("0.095"), ("xiaohongshu.com", "xhslink.com"), True, False),
+    Platform("kuaishou", "快手", "kuaishou.get.video_transcript", Decimal("0.06"), ("kuaishou.com", "gifshow.com", "chenzhongtech.com"), True, False),
+    Platform("bilibili", "B站", "bilibili.get.video_transcript", Decimal("0.005"), ("bilibili.com",), False, True),
     Platform("weibo", "微博", "weibo.videos.transcript.get", Decimal("0.06"), ("weibo.com", "weibo.cn"), True, False),
     Platform("toutiao", "今日头条", "toutiao.videos.transcript.get", Decimal("0.06"), ("toutiao.com",), True, False),
     Platform("xigua", "西瓜视频", "xigua.videos.transcript.get", Decimal("0.06"), ("ixigua.com",), True, False),
-    Platform("tiktok", "TikTok", "tiktok.videos.transcript.get", Decimal("0.0025"), ("tiktok.com",), True, True),
-    Platform("youtube", "YouTube", "youtube.videos.transcript.get", Decimal("0.005"), ("youtube.com", "youtu.be", "youtube-nocookie.com"), False, True),
-    Platform("instagram", "Instagram", "instagram.posts.transcript.get", Decimal("0.005"), ("instagram.com",), True, False),
-    Platform("x", "X", "x.posts.transcript.get", Decimal("0.06"), ("x.com", "twitter.com"), True, False),
-    Platform("reddit", "Reddit", "reddit.posts.transcript.get", Decimal("0.005"), ("reddit.com", "redd.it"), True, False),
+    Platform("tiktok", "TikTok", "tiktok.get.video_transcript", Decimal("0.0025"), ("tiktok.com",), True, True),
+    Platform("youtube", "YouTube", "youtube.get.video_transcript", Decimal("0.005"), ("youtube.com", "youtu.be", "youtube-nocookie.com"), False, True),
+    Platform("instagram", "Instagram", "instagram.get.post_transcript", Decimal("0.005"), ("instagram.com",), True, False),
+    Platform("x", "X", "x.get.post_transcript", Decimal("0.06"), ("x.com", "twitter.com"), True, False),
+    Platform("reddit", "Reddit", "reddit.get.post_transcript", Decimal("0.005"), ("reddit.com", "redd.it"), True, False),
 ]}
 
 BV_ID = re.compile(r"(BV[0-9A-Za-z]{10})")

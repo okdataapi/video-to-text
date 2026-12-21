@@ -19,9 +19,9 @@ os.environ["NO_PROXY"] = "*"
 import video_to_text as v2t  # noqa: E402
 from mock_okdata import TEST_KEY, MockOkdata, error, ok  # noqa: E402
 
-DOUYIN_PATH = "/v1/douyin/videos/transcript/get"
-XHS_PATH = "/v1/xiaohongshu/videos/transcript/get"
-BILI_PATH = "/v1/bilibili/videos/transcript/get"
+DOUYIN_PATH = "/v1/douyin/get/video_transcript"
+XHS_PATH = "/v1/xiaohongshu/get/video_transcript"
+BILI_PATH = "/v1/bilibili/get/video_transcript"
 SHARE = "7.43 复制打开抖音，看看【某某的作品】用 AI 写代码 # 编程 https://v.douyin.com/iAbC123/ U@L.Ji 09/12 mDH:/"
 TRANSCRIPT = {"video_id": "7616698712974233253", "lang": "zh", "text": "从创建一个项目开始。然后开始功能开发。",
               "segments": [{"start": 0, "end": 2.787, "text": "从创建一个项目开始。"},
@@ -94,7 +94,7 @@ class CliTest(unittest.TestCase):
         def douyin(q):
             if q.get("id") == "404":
                 return 404, error("not_found")
-            return 200, ok("douyin.videos.transcript.get", item=TRANSCRIPT, amount="0.044")
+            return 200, ok("douyin.get.video_transcript", item=TRANSCRIPT, amount="0.044")
 
         self.api = MockOkdata({
             DOUYIN_PATH: douyin,
