@@ -123,7 +123,7 @@ video-to-text -f 竞品.txt -o 文字稿/   # 再把整个文件夹交给 Claude
 - B站 `b23.tv` 短链请先在浏览器打开，复制带 BV 号的地址。
 
 算个账：拆 100 条抖音视频是 $6，100 条小红书 $9.50，100 条 B站 $0.50。按次付费，不用订阅。价格以
-[prices.json](https://github.com/okdataapi/okdata/blob/main/docs/prices.json) 为准。
+[prices.json](https://okdata.online/prices.json) 为准。
 
 ## 说明
 
