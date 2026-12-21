@@ -151,7 +151,7 @@ def read_inputs(items: List[str], files: List[str]) -> List[str]:
 
 def fetch(target: Target, lang: Optional[str], key: str, sleep: Callable[[float], None] = time.sleep) -> Dict[str, Any]:
     """One paid call; retries reuse the Idempotency-Key, so a lost answer is not charged twice (a retry after a
-    data-source failure may be)."""
+    platform failure may be)."""
     p = target.platform
     params = {"url": target.url, "id": target.id, "lang": lang if p.takes_lang else None, "view": "standard"}
     query = urlencode({k: v for k, v in params.items() if v})
@@ -174,7 +174,7 @@ def _http_error(exc: HTTPError) -> ApiError:
 
 def request_json(url: str, headers: Dict[str, str], sleep: Callable[[float], None] = time.sleep) -> Dict[str, Any]:
     """GET with up to 2 retries on the same Idempotency-Key: a lost answer is replayed, not charged again, but a
-    retry after a data-source failure may be charged again. After a lost answer the call may still be running on
+    retry after a platform failure may be charged again. After a lost answer the call may still be running on
     the server: wait for it, and if we give up, say the charge is unknown."""
     retries, waits, ambiguous = 0, 0, False
     while True:
