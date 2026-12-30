@@ -142,7 +142,7 @@ video-to-text -f 竞品.txt -o 文字稿/   # 再把整个文件夹交给 Claude
 YouTube, Instagram, X or Reddit video into text, SRT, VTT, Markdown with timestamps, or JSON. Paste a link or a whole
 share text copied from the app; the platform is detected from the link. Several links or a file of links work too.
 Data comes from the [okdata](https://okdata.online/?src=gh-video-to-text) social data API, paid per call: Douyin
-$0.06 per video, RedNote $0.095, Bilibili $0.005, TikTok $0.0025 (full table above). A new key comes with trial
+$0.06 per video, RedNote $0.095, Bilibili $0.005, TikTok $0.0025 (full table above). A new account usually comes with trial
 credit. One Python file, standard library only, Python 3.9+, MIT.
 
 ```bash
